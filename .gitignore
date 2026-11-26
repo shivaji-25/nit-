@@ -1,0 +1,8 @@
+node_modules/
+node_modules.repair-backup/
+dist/
+.env
+.DS_Store
+*.log
+*.timestamp-*.mjs
+.vscode/

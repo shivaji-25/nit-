@@ -1,0 +1,17 @@
+{
+  "name": "Kaveri Order-to-Audit",
+  "short_name": "Kaveri Snacks",
+  "description": "Order-to-Audit ERP & Field Sales PWA for Tamil Nadu snack manufacturing",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F7F5",
+  "theme_color": "#1F5C3A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
