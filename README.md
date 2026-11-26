@@ -1,4 +1,4 @@
-# Order-to-Audit System (Kaveri Traditional Snacks, Tamil Nadu)
+# Order-to-Audit System ( Traditional Snacks, Tamil Nadu)
 
 A full-stack MERN ERP prototype built for a South Indian snack manufacturer in Tamil Nadu. It captures every transaction once at its source—from field salesman mobile order capture (including offline queuing) through production runs, variance alerts, GST invoicing, dispatch, payments, and monthly auditor exports.
 
